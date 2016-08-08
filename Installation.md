@@ -8,6 +8,7 @@ vagrant up --provider virtualbox
 vagrant ssh
 make
 
+
 ```
 # Windows 10
 install 
@@ -22,5 +23,6 @@ cd ng2-typescript-atom
 vagrant up --provider virtualbox
 DISPLAY=localhost:0 vagrant ssh
 make
+
 
 ```
