@@ -18,7 +18,7 @@ install
 2. Open git bash
 
 ```bash
-git clone git@github.com:unkindest/ng2-typescript-atom.git
+git clone https://github.com/unkindest/ng2-typescript-atom.git
 cd ng2-typescript-atom
 vagrant up --provider virtualbox
 DISPLAY=localhost:0 vagrant ssh
