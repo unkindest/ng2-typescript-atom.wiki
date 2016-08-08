@@ -12,8 +12,10 @@ make
 # Windows 10
 install 
 [xming](https://sourceforge.net/projects/xming/) and [git](https://git-scm.com/downloads)
-run xming
-Open git bash
+
+1. run xming
+2. Open git bash
+
 ```bash
 git clone git@github.com:unkindest/ng2-typescript-atom.git
 cd ng2-typescript-atom
